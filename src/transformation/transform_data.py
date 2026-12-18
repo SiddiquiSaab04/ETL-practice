@@ -44,4 +44,12 @@ def transform_products(data):
     "price": "product_price",
     "stock": "available_stock"
     })
+    print(df.columns.tolist())
+    from pathlib import Path
+
+    output_path = Path("data/processed/products.csv")
+
+    df.to_csv(output_path, index=False)
+
+    print("Transformed data saved successfully!")
     return df
