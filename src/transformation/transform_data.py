@@ -30,12 +30,18 @@ def transform_products(data):
     df["price"],
     errors="coerce")
     # print(df["price"].isnull().sum())
-    # Check invalid prices
-    invalid_prices = df[df["price"] < 0]
+#     # Check invalid prices
+#     invalid_prices = df[df["price"] < 0]
 
-# Check invalid stock
-    invalid_stock = df[df["stock"] < 0]
+#   # Check invalid stock
+#     invalid_stock = df[df["stock"] < 0]
 
-    print("Invalid prices:", len(invalid_prices))
-    print("Invalid stock:", len(invalid_stock))
+#     print("Invalid prices:", len(invalid_prices))
+#     print("Invalid stock:", len(invalid_stock))
+    df = df.rename(columns={
+    "id": "product_id",
+    "title": "product_name",
+    "price": "product_price",
+    "stock": "available_stock"
+    })
     return df
