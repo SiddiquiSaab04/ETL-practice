@@ -10,6 +10,7 @@ from src.loading.db_connection import get_connection
 
 from src.loading.load_data import create_products_table
 from src.loading.load_data import load_products
+from src.loading.load_data import get_last_product_id
 
 
 def main():
@@ -35,7 +36,8 @@ def main():
 
     # create_products_table()
     load_products()
-
+    last_id = get_last_product_id()
+    print("Last processed product ID:", last_id)
 
 if __name__ == "__main__":
     main()

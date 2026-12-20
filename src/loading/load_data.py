@@ -50,3 +50,15 @@ def load_products():
         total = connection.execute(text("SELECT count(*) FROM products")).scalar()
 
     print(f"{len(df)} rows processed, products table now has {total} rows")
+
+def get_last_product_id():
+    query = """
+    SELECT COALESCE(MAX(product_id),0)
+    FROM PRODUCTS
+    """
+    with get_connection() as connection:
+        result = connection.exec_driver_sql(query)
+        last_id = result.scalar()
+    return last_id
+
+
