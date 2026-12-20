@@ -9,3 +9,187 @@ product_id,product_name,product_price,category,available_stock,rating
 8,Dior J'adore,89.99,fragrances,98,3.8
 9,Dolce Shine Eau de,69.99,fragrances,4,3.96
 10,Gucci Bloom Eau de,79.99,fragrances,91,2.74
+11,Annibale Colombo Bed,1899.99,furniture,88,4.77
+12,Annibale Colombo Sofa,2499.99,furniture,60,3.92
+13,Bedside Table African Cherry,299.99,furniture,64,2.87
+14,Knoll Saarinen Executive Conference Chair,499.99,furniture,26,4.88
+15,Wooden Bathroom Sink With Mirror,799.99,furniture,7,3.59
+16,Apple,1.99,groceries,8,4.19
+17,Beef Steak,12.99,groceries,86,4.47
+18,Cat Food,8.99,groceries,46,3.13
+19,Chicken Meat,9.99,groceries,97,3.19
+20,Cooking Oil,4.99,groceries,10,4.8
+21,Cucumber,1.49,groceries,84,4.07
+22,Dog Food,10.99,groceries,71,4.55
+23,Eggs,2.99,groceries,9,2.53
+24,Fish Steak,14.99,groceries,74,3.78
+25,Green Bell Pepper,1.29,groceries,33,3.25
+26,Green Chili Pepper,0.99,groceries,3,3.66
+27,Honey Jar,6.99,groceries,34,3.97
+28,Ice Cream,5.49,groceries,27,3.39
+29,Juice,3.99,groceries,50,3.94
+30,Kiwi,2.49,groceries,99,4.93
+31,Lemon,0.79,groceries,31,3.53
+32,Milk,3.49,groceries,27,2.61
+33,Mulberry,4.99,groceries,99,4.95
+34,Nescafe Coffee,7.99,groceries,57,4.82
+35,Potatoes,2.29,groceries,13,4.81
+36,Protein Powder,19.99,groceries,80,4.18
+37,Red Onions,1.99,groceries,82,4.2
+38,Rice,5.99,groceries,59,3.18
+39,Soft Drinks,1.99,groceries,53,4.75
+40,Strawberry,3.99,groceries,46,3.08
+41,Tissue Paper Box,2.49,groceries,86,2.69
+42,Water,0.99,groceries,53,4.96
+43,Decoration Swing,59.99,home-decoration,47,3.16
+44,Family Tree Photo Frame,29.99,home-decoration,77,4.53
+45,House Showpiece Plant,39.99,home-decoration,28,4.67
+46,Plant Pot,14.99,home-decoration,59,3.01
+47,Table Lamp,49.99,home-decoration,9,3.55
+48,Bamboo Spatula,7.99,kitchen-accessories,37,3.27
+49,Black Aluminium Cup,5.99,kitchen-accessories,75,4.46
+50,Black Whisk,9.99,kitchen-accessories,73,3.9
+51,Boxed Blender,39.99,kitchen-accessories,9,4.56
+52,Carbon Steel Wok,29.99,kitchen-accessories,40,4.05
+53,Chopping Board,12.99,kitchen-accessories,14,3.7
+54,Citrus Squeezer Yellow,8.99,kitchen-accessories,22,4.63
+55,Egg Slicer,6.99,kitchen-accessories,40,3.09
+56,Electric Stove,49.99,kitchen-accessories,21,4.11
+57,Fine Mesh Strainer,9.99,kitchen-accessories,85,3.04
+58,Fork,3.99,kitchen-accessories,7,3.11
+59,Glass,4.99,kitchen-accessories,46,4.02
+60,Grater Black,10.99,kitchen-accessories,84,3.21
+61,Hand Blender,34.99,kitchen-accessories,84,3.86
+62,Ice Cube Tray,5.99,kitchen-accessories,13,4.71
+63,Kitchen Sieve,7.99,kitchen-accessories,68,3.09
+64,Knife,14.99,kitchen-accessories,7,3.26
+65,Lunch Box,12.99,kitchen-accessories,94,4.93
+66,Microwave Oven,89.99,kitchen-accessories,59,4.82
+67,Mug Tree Stand,15.99,kitchen-accessories,88,2.64
+68,Pan,24.99,kitchen-accessories,90,2.79
+69,Plate,3.99,kitchen-accessories,66,3.65
+70,Red Tongs,6.99,kitchen-accessories,82,4.42
+71,Silver Pot With Glass Cap,39.99,kitchen-accessories,40,3.22
+72,Slotted Turner,8.99,kitchen-accessories,88,3.4
+73,Spice Rack,19.99,kitchen-accessories,79,4.87
+74,Spoon,4.99,kitchen-accessories,59,4.03
+75,Tray,16.99,kitchen-accessories,71,4.62
+76,Wooden Rolling Pin,11.99,kitchen-accessories,80,2.92
+77,Yellow Peeler,5.99,kitchen-accessories,35,4.24
+78,Apple MacBook Pro 14 Inch Space Grey,1999.99,laptops,24,3.65
+79,Asus Zenbook Pro Dual Screen Laptop,1799.99,laptops,45,3.95
+80,Huawei Matebook X Pro,1399.99,laptops,75,4.98
+81,Lenovo Yoga 920,1099.99,laptops,40,2.86
+82,New DELL XPS 13 9300 Laptop,1499.99,laptops,74,2.67
+83,Blue & Black Check Shirt,29.99,mens-shirts,38,3.64
+84,Gigabyte Aorus Men Tshirt,24.99,mens-shirts,90,3.18
+85,Man Plaid Shirt,34.99,mens-shirts,82,3.46
+86,Man Short Sleeve Shirt,19.99,mens-shirts,2,2.9
+87,Men Check Shirt,27.99,mens-shirts,95,2.72
+88,Nike Air Jordan 1 Red And Black,149.99,mens-shoes,7,4.77
+89,Nike Baseball Cleats,79.99,mens-shoes,12,3.88
+90,Puma Future Rider Trainers,89.99,mens-shoes,90,4.9
+91,Sports Sneakers Off White & Red,119.99,mens-shoes,17,4.77
+92,Sports Sneakers Off White Red,109.99,mens-shoes,62,4.69
+93,Brown Leather Belt Watch,89.99,mens-watches,32,4.19
+94,Longines Master Collection,1499.99,mens-watches,100,3.87
+95,Rolex Cellini Date Black Dial,8999.99,mens-watches,40,4.97
+96,Rolex Cellini Moonphase,12999.99,mens-watches,36,2.58
+97,Rolex Datejust,10999.99,mens-watches,86,3.66
+98,Rolex Submariner Watch,13999.99,mens-watches,55,2.69
+99,Amazon Echo Plus,99.99,mobile-accessories,61,4.99
+100,Apple Airpods,129.99,mobile-accessories,67,4.15
+101,Apple AirPods Max Silver,549.99,mobile-accessories,59,3.47
+102,Apple Airpower Wireless Charger,79.99,mobile-accessories,1,3.68
+103,Apple HomePod Mini Cosmic Grey,99.99,mobile-accessories,27,4.62
+104,Apple iPhone Charger,19.99,mobile-accessories,31,4.15
+105,Apple MagSafe Battery Pack,99.99,mobile-accessories,1,3.62
+106,Apple Watch Series 4 Gold,349.99,mobile-accessories,33,2.74
+107,Beats Flex Wireless Earphones,49.99,mobile-accessories,50,4.24
+108,iPhone 12 Silicone Case with MagSafe Plum,29.99,mobile-accessories,69,3.62
+109,Monopod,19.99,mobile-accessories,48,4.43
+110,Selfie Lamp with iPhone,14.99,mobile-accessories,58,3.55
+111,Selfie Stick Monopod,12.99,mobile-accessories,11,3.88
+112,TV Studio Camera Pedestal,499.99,mobile-accessories,15,2.78
+113,Generic Motorcycle,3999.99,motorcycle,34,4.91
+114,Kawasaki Z800,8999.99,motorcycle,52,3.98
+115,MotoGP CI.H1,14999.99,motorcycle,10,2.97
+116,Scooter Motorcycle,2999.99,motorcycle,84,2.53
+117,Sportbike Motorcycle,7499.99,motorcycle,0,3.94
+118,Attitude Super Leaves Hand Soap,8.99,skin-care,94,3.19
+119,Olay Ultra Moisture Shea Butter Body Wash,12.99,skin-care,34,4.51
+120,Vaseline Men Body and Face Lotion,9.99,skin-care,95,3.16
+121,iPhone 5s,199.99,smartphones,25,2.83
+122,iPhone 6,299.99,smartphones,60,3.41
+123,iPhone 13 Pro,1099.99,smartphones,56,4.12
+124,iPhone X,899.99,smartphones,37,2.51
+125,Oppo A57,249.99,smartphones,19,3.94
+126,Oppo F19 Pro Plus,399.99,smartphones,78,3.51
+127,Oppo K1,299.99,smartphones,55,4.25
+128,Realme C35,149.99,smartphones,48,4.2
+129,Realme X,299.99,smartphones,12,3.7
+130,Realme XT,349.99,smartphones,80,4.58
+131,Samsung Galaxy S7,299.99,smartphones,67,3.3
+132,Samsung Galaxy S8,499.99,smartphones,0,4.4
+133,Samsung Galaxy S10,699.99,smartphones,19,3.06
+134,Vivo S1,249.99,smartphones,50,3.5
+135,Vivo V9,299.99,smartphones,82,3.6
+136,Vivo X21,499.99,smartphones,7,4.26
+137,American Football,19.99,sports-accessories,53,4.91
+138,Baseball Ball,8.99,sports-accessories,100,2.57
+139,Baseball Glove,24.99,sports-accessories,22,3.96
+140,Basketball,14.99,sports-accessories,75,4.66
+141,Basketball Rim,39.99,sports-accessories,43,4.6
+142,Cricket Ball,12.99,sports-accessories,30,3.53
+143,Cricket Bat,29.99,sports-accessories,98,3.17
+144,Cricket Helmet,44.99,sports-accessories,10,4.69
+145,Cricket Wicket,29.99,sports-accessories,25,4.73
+146,Feather Shuttlecock,5.99,sports-accessories,95,2.85
+147,Football,17.99,sports-accessories,96,3.28
+148,Golf Ball,9.99,sports-accessories,84,4.3
+149,Iron Golf,49.99,sports-accessories,90,4.41
+150,Metal Baseball Bat,29.99,sports-accessories,16,4.66
+151,Tennis Ball,6.99,sports-accessories,28,4.06
+152,Tennis Racket,49.99,sports-accessories,6,4.03
+153,Volleyball,11.99,sports-accessories,0,3.84
+154,Black Sun Glasses,29.99,sunglasses,60,4.41
+155,Classic Sun Glasses,24.99,sunglasses,1,3.86
+156,Green and Black Glasses,34.99,sunglasses,24,4.55
+157,Party Glasses,19.99,sunglasses,86,2.79
+158,Sunglasses,22.99,sunglasses,27,3.02
+159,iPad Mini 2021 Starlight,499.99,tablets,47,3.18
+160,Samsung Galaxy Tab S8 Plus Grey,599.99,tablets,62,4.68
+161,Samsung Galaxy Tab White,349.99,tablets,92,3.72
+162,Blue Frock,29.99,tops,52,4.17
+163,Girl Summer Dress,19.99,tops,43,4.77
+164,Gray Dress,34.99,tops,55,2.72
+165,Short Frock,24.99,tops,22,3.23
+166,Tartan Dress,39.99,tops,73,4.05
+167,300 Touring,28999.99,vehicle,54,4.05
+168,Charger SXT RWD,32999.99,vehicle,57,2.58
+169,Dodge Hornet GT Plus,24999.99,vehicle,82,2.65
+170,Durango SXT RWD,36999.99,vehicle,95,4.07
+171,Pacifica Touring,31999.99,vehicle,53,3.62
+172,Blue Women's Handbag,49.99,womens-bags,76,2.92
+173,Heshe Women's Leather Bag,129.99,womens-bags,99,4.92
+174,Prada Women Bag,599.99,womens-bags,75,2.71
+175,White Faux Leather Backpack,39.99,womens-bags,39,3.36
+176,Women Handbag Black,59.99,womens-bags,11,2.89
+177,Black Women's Gown,129.99,womens-dresses,25,3.64
+178,Corset Leather With Skirt,89.99,womens-dresses,30,3.05
+179,Corset With Black Skirt,79.99,womens-dresses,33,4.52
+180,Dress Pea,49.99,womens-dresses,6,4.88
+181,Marni Red & Black Suit,179.99,womens-dresses,62,4.48
+182,Green Crystal Earring,29.99,womens-jewellery,54,3.96
+183,Green Oval Earring,24.99,womens-jewellery,73,3.57
+184,Tropical Earring,19.99,womens-jewellery,1,4.4
+185,Black & Brown Slipper,19.99,womens-shoes,3,2.53
+186,Calvin Klein Heel Shoes,79.99,womens-shoes,93,4.92
+187,Golden Shoes Woman,49.99,womens-shoes,88,3.26
+188,Pampi Shoes,29.99,womens-shoes,49,3.05
+189,Red Shoes,34.99,womens-shoes,7,3.25
+190,IWC Ingenieur Automatic Steel,4999.99,womens-watches,90,2.93
+191,Rolex Cellini Moonphase,15999.99,womens-watches,52,3.83
+192,Rolex Datejust Women,10999.99,womens-watches,4,2.86
+193,Watch Gold for Women,799.99,womens-watches,0,4.24
+194,Women's Wrist Watch,129.99,womens-watches,12,3.52

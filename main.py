@@ -6,7 +6,10 @@ from src.extraction.fetch_data import (
 from src.transformation.transform_data import (
     transform_products
 )    
+from src.loading.db_connection import get_connection
 
+from src.loading.load_data import create_products_table
+from src.loading.load_data import load_products
 
 
 def main():
@@ -26,7 +29,12 @@ def main():
     save_raw_data(products_data)
     transform_products(products_data)
 
+    with get_connection() as connection:
+        result = connection.exec_driver_sql("SELECT version();")
+        print(result.fetchone())
 
+    # create_products_table()
+    load_products()
 
 
 if __name__ == "__main__":

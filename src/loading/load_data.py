@@ -1,0 +1,47 @@
+import pandas as pd
+from sqlalchemy import text
+
+from src.loading.db_connection import get_connection
+
+INSERT_QUERY = text("""
+    INSERT INTO products (
+        product_id, product_name, product_price,
+        category, available_stock, rating
+    )
+    VALUES (
+        :product_id, :product_name, :product_price,
+        :category, :available_stock, :rating
+    )
+    ON CONFLICT (product_id) DO NOTHING
+""")
+
+
+def create_products_table():
+
+    query = """
+    CREATE TABLE IF NOT EXISTS products (
+        product_id INTEGER PRIMARY KEY,
+        product_name VARCHAR(255) NOT NULL,
+        product_price NUMERIC(10, 2),
+        category VARCHAR(100),
+        available_stock INTEGER,
+        rating NUMERIC(3, 2)
+    );
+    """
+
+    with get_connection() as connection:
+        connection.exec_driver_sql(query)
+        connection.commit()
+
+    print("Products table created successfully!")
+
+
+def load_products():
+    df = pd.read_csv("data/processed/products.csv")
+
+    with get_connection() as connection:
+        connection.execute(INSERT_QUERY, df.to_dict(orient="records"))
+        connection.commit()
+        total = connection.execute(text("SELECT count(*) FROM products")).scalar()
+
+    print(f"{len(df)} rows processed, products table now has {total} rows")
