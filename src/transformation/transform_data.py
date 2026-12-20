@@ -2,6 +2,9 @@ import pandas as pd
 
 def transform_products(data):
     products = data["products"]
+    if not products:
+        print("No new products to transform.")
+        return None
     df = pd.DataFrame(products)
     # print(df.head())
     required_columns = [
@@ -53,3 +56,9 @@ def transform_products(data):
 
     print("Transformed data saved successfully!")
     return df
+
+def get_new_products(df, last_id):
+
+    new_products = df[df["product_id"] > last_id]
+
+    return new_products

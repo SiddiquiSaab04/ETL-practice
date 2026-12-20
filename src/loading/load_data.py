@@ -61,4 +61,19 @@ def get_last_product_id():
         last_id = result.scalar()
     return last_id
 
+def load_new_products(df):
+    if df.empty:
+        print("No new products to load.")
+        return
+
+    with get_connection() as connection:
+        df.to_sql(
+            name="products",
+            con=connection,
+            if_exists="append",
+            index=False
+        )
+        connection.commit()
+
+    print(f"{len(df)} new products loaded successfully.")
 
