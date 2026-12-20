@@ -12,7 +12,12 @@ INSERT_QUERY = text("""
         :product_id, :product_name, :product_price,
         :category, :available_stock, :rating
     )
-    ON CONFLICT (product_id) DO NOTHING
+    ON CONFLICT (product_id) DO UPDATE SET
+        product_name    = EXCLUDED.product_name,
+        product_price   = EXCLUDED.product_price,
+        category        = EXCLUDED.category,
+        available_stock = EXCLUDED.available_stock,
+        rating          = EXCLUDED.rating
 """)
 
 
