@@ -1,48 +1,51 @@
+import logging
 
-import json
-from src.extraction.fetch_data import (
-    fetch_products,
-    save_raw_data)
+from src.extraction.fetch_data import fetch_products, save_raw_data
 from src.transformation.transform_data import (
-    transform_products
-)    
-from src.loading.db_connection import get_connection
+    transform_products,
+    get_new_products
+)
+from src.loading.load_data import (
+    create_products_table,
+    get_last_product_id,
+    load_new_products
+)
 
-from src.loading.load_data import create_products_table
-from src.loading.load_data import load_products
-from src.loading.load_data import get_last_product_id
-from src.transformation.transform_data import get_new_products
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s - %(levelname)s - %(message)s"
+)
 
-def main():
-    from src.loading.load_data import get_last_product_id
-    last_id = get_last_product_id()
-    print(f"Loading products after ID {last_id}")
 
-    products_data = fetch_products(last_id=last_id)
-    # print(type(products_data))
-    # print(products_data.keys())
+def run_pipeline():
+    try:
+        logging.info("ETL Pipeline started")
 
-    products = products_data["products"]
+        # Step 1: Create table
+        create_products_table()
 
-    # print(type(products))
-    # print(len(products))
-    # print("\nFirst product:")
-    # print(json.dumps(products[0], indent=4))
-    
+        # Step 2: Extract
+        raw_data = fetch_products(limit=10)
+        save_raw_data(raw_data)
+        logging.info("Extraction completed")
 
-    save_raw_data(products_data)
-    products_df = transform_products(products_data)
-    if products_df is None:
-        print("No changes.")
-        return
+        # Step 3: Transform
+        df = transform_products(raw_data)
+        logging.info("Transformation completed")
 
-    with get_connection() as connection:
-        result = connection.exec_driver_sql("SELECT version();")
-        print(result.fetchone())
+        # Step 4: Incremental filtering
+        last_id = get_last_product_id()
+        new_products = get_new_products(df, last_id)
 
-    # create_products_table()
-    load_products()
-    
+        # Step 5: Load
+        load_new_products(new_products)
+
+        logging.info("ETL Pipeline completed successfully")
+
+    except Exception:
+        logging.exception("ETL Pipeline failed")
+        raise
+
 
 if __name__ == "__main__":
-    main()
+    run_pipeline()
