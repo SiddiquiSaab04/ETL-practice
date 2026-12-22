@@ -40,6 +40,24 @@ def create_products_table():
 
     print("Products table created successfully!")
 
+def create_staging_products_table():
+    query = """
+    CREATE TABLE IF NOT EXISTS staging_products (
+        staging_id SERIAL PRIMARY KEY,
+        run_id INTEGER NOT NULL ,
+        product_id INTEGER NOT NULL,
+        product_name VARCHAR(255) NOT NULL,
+        product_price NUMERIC(10, 2),
+        category VARCHAR(100),
+        available_stock INTEGER,
+        rating NUMERIC(3, 2) ,
+        loaded_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+    )    
+    """
+    with get_connection() as connection:
+        connection.exec_driver_sql(query)
+        connection.commit()
+        print("Staging table created successfully!")
 
 def load_products():
     df = pd.read_csv("data/processed/products.csv")

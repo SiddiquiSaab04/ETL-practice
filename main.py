@@ -7,8 +7,9 @@ from src.transformation.transform_data import (
 )
 from src.loading.load_data import (
     create_products_table,
+    create_staging_products_table,
     get_last_product_id,
-    load_new_products
+    load_new_products,
 )
 
 logging.basicConfig(
@@ -23,6 +24,7 @@ def run_pipeline():
 
         # Step 1: Create table
         create_products_table()
+        create_staging_products_table()
 
         # Step 2: Extract
         raw_data = fetch_products(limit=10)
