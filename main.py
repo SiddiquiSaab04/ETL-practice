@@ -1,5 +1,5 @@
 import logging
-
+import uuid
 from src.extraction.fetch_data import fetch_products, save_raw_data
 from src.transformation.transform_data import (
     transform_products,
@@ -10,6 +10,8 @@ from src.loading.load_data import (
     create_staging_products_table,
     get_last_product_id,
     load_new_products,
+    load_staging_products,
+    merge_staging_to_products
 )
 
 logging.basicConfig(
@@ -19,8 +21,11 @@ logging.basicConfig(
 
 
 def run_pipeline():
+
     try:
         logging.info("ETL Pipeline started")
+        run_id = str(uuid.uuid4())
+
 
         # Step 1: Create table
         create_products_table()
@@ -38,6 +43,8 @@ def run_pipeline():
         # Step 4: Incremental filtering
         last_id = get_last_product_id()
         new_products = get_new_products(df, last_id)
+        load_staging_products(df, run_id)
+        merge_staging_to_products(run_id)
 
         # Step 5: Load
         load_new_products(new_products)

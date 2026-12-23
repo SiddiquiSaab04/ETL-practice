@@ -62,3 +62,4 @@ def get_new_products(df, last_id):
     new_products = df[df["product_id"] > last_id]
 
     return new_products
+

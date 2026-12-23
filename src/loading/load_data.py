@@ -42,9 +42,9 @@ def create_products_table():
 
 def create_staging_products_table():
     query = """
-    CREATE TABLE IF NOT EXISTS staging_products (
+    CREATE TABLE IF NOT EXISTS products_staging (
         staging_id SERIAL PRIMARY KEY,
-        run_id INTEGER NOT NULL ,
+        run_id VARCHAR(36) NOT NULL,
         product_id INTEGER NOT NULL,
         product_name VARCHAR(255) NOT NULL,
         product_price NUMERIC(10, 2),
@@ -95,3 +95,59 @@ def load_new_products(df):
 
     print(f"{len(df)} new products loaded successfully.")
 
+
+def load_staging_products(df, run_id):
+
+    if df.empty:
+        print("No products to stage.")
+        return
+
+    staging_df = df.copy()
+    staging_df["run_id"] = run_id
+
+    with get_connection() as connection:
+        staging_df.to_sql(
+            name="products_staging",
+            con=connection,
+            if_exists="append",
+            index=False
+        )
+        connection.commit()
+
+    print(f"{len(staging_df)} products inserted into staging.")
+
+
+def merge_staging_to_products(run_id):
+    query = text("""
+        INSERT INTO products (
+            product_id,
+            product_name,
+            product_price,
+            category,
+            available_stock,
+            rating
+        )
+        SELECT
+            product_id,
+            product_name,
+            product_price,
+            category,
+            available_stock,
+            rating
+        FROM products_staging
+        WHERE run_id = :run_id
+
+        ON CONFLICT (product_id)
+        DO UPDATE SET
+            product_name = EXCLUDED.product_name,
+            product_price = EXCLUDED.product_price,
+            category = EXCLUDED.category,
+            available_stock = EXCLUDED.available_stock,
+            rating = EXCLUDED.rating;
+    """)
+
+    with get_connection() as connection:
+        connection.execute(query, {"run_id": run_id})
+        connection.commit()
+
+    print("Staging data merged into products successfully!")
