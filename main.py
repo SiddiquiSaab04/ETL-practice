@@ -5,6 +5,7 @@ from src.transformation.transform_data import (
     transform_products,
     get_new_products
 )
+from src.validators.validate_data import validate_products
 from src.loading.load_data import (
     create_products_table,
     create_staging_products_table,
@@ -39,6 +40,9 @@ def run_pipeline():
         # Step 3: Transform
         df = transform_products(raw_data)
         logging.info("Transformation completed")
+
+        # Step 3.5: Validate
+        df = validate_products(df)
 
         # Step 4: Incremental filtering
         last_id = get_last_product_id()
